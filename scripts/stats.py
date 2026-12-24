@@ -14,6 +14,7 @@ import argparse
 import datetime as dt
 import json
 import os
+import re
 import sys
 import urllib.request
 from pathlib import Path
@@ -68,6 +69,49 @@ def fetch(login: str, token: str) -> dict:
     if data.get("errors"):
         raise SystemExit(f"GraphQL errors: {data['errors']}")
     return data["data"]["user"]
+
+
+def public_calendar(login: str) -> dict | None:
+    """The calendar exactly as the public profile page shows it.
+
+    The workflow token only sees public repositories, so the GraphQL calendar
+    misses private work that the profile itself counts. The public page
+    includes those counts when "private contributions" is on in profile
+    settings. Returns None if the page can't be read, and the GraphQL
+    calendar is used instead.
+    """
+    try:
+        req = urllib.request.Request(f"https://github.com/users/{login}/contributions",
+                                     headers={"User-Agent": "profile-stats"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            page = r.read().decode("utf-8", "replace")
+    except OSError as e:
+        print(f"public calendar unavailable: {e}", file=sys.stderr)
+        return None
+    dates = {}
+    for tag in re.findall(r"<td\b[^>]*ContributionCalendar-day[^>]*>", page):
+        d = re.search(r'data-date="(\d{4}-\d{2}-\d{2})"', tag)
+        i = re.search(r'\bid="([^"]+)"', tag)
+        if d and i:
+            dates[i.group(1)] = d.group(1)
+    counts = {}
+    for for_id, text in re.findall(r'<tool-tip\b[^>]*\bfor="([^"]+)"[^>]*>([^<]*)</tool-tip>', page):
+        if for_id in dates:
+            m = re.match(r"\s*([\d,]+)\s+contribution", text)
+            counts[dates[for_id]] = int(m.group(1).replace(",", "")) if m else 0
+    total = re.search(r"([\d,]+)\s+contributions?\s+in the last year", page)
+    if len(counts) < 300 or not total:
+        print(f"public calendar not understood ({len(counts)} days)", file=sys.stderr)
+        return None
+    weeks, week = [], []
+    for day in sorted(counts):
+        if week and dt.date.fromisoformat(day).weekday() == 6:   # weeks start on Sunday
+            weeks.append({"contributionDays": week})
+            week = []
+        week.append({"date": day, "contributionCount": counts[day]})
+    if week:
+        weeks.append({"contributionDays": week})
+    return {"totalContributions": int(total.group(1).replace(",", "")), "weeks": weeks}
 
 
 def summarise(u: dict) -> dict:
@@ -203,6 +247,10 @@ def main() -> None:
         if not token:
             raise SystemExit("GITHUB_TOKEN is not set")
         u = fetch(a.user, token)
+        cal = public_calendar(a.user)
+        api_total = u["contributionsCollection"]["contributionCalendar"]["totalContributions"]
+        if cal and cal["totalContributions"] >= api_total:
+            u["contributionsCollection"]["contributionCalendar"] = cal
     s = summarise(u)
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
