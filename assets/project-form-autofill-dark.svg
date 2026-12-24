@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="300" viewBox="0 0 620 300" role="img" aria-label="dynamic form autofill: Upload any form. Gemini reads the layout and turns it into a live digital form, then dictation fills the fields. Nothing hard-coded.">
+<title>dynamic form autofill: Upload any form. Gemini reads the layout and turns it into a live digital form, then dictation fills the fields. Nothing hard-coded.</title>
+<rect x="0.5" y="0.5" width="619" height="299" rx="16" fill="#0A0A0A" stroke="#262626"/>
+<text x="30" y="42" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" letter-spacing="1.6" fill="#7A7A72">02  ·  AI · FULL STACK</text>
+<circle cx="578" cy="38" r="16" fill="#161616" stroke="#262626"/>
+<path d="M572,44 L584,32 M575,32 L584,32 L584,41" fill="none" stroke="#E07856" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="28" y="92" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="-0.6" fill="#EDEDED">dynamic form autofill</text>
+<text x="30" y="130" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" fill="#B5B5AF">Upload any form. Gemini reads the layout and</text>
+<text x="30" y="155" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" fill="#B5B5AF">turns it into a live digital form, then</text>
+<text x="30" y="180" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" fill="#B5B5AF">dictation fills the fields. Nothing hard-coded.</text>
+<rect x="30.0" y="216.0" width="96.0" height="27" rx="7" fill="#161616" stroke="#262626"/>
+<text x="42.0" y="233.7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#B5B5AF">TypeScript</text>
+<rect x="134.0" y="216.0" width="60.0" height="27" rx="7" fill="#161616" stroke="#262626"/>
+<text x="146.0" y="233.7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#B5B5AF">React</text>
+<rect x="202.0" y="216.0" width="52.8" height="27" rx="7" fill="#161616" stroke="#262626"/>
+<text x="214.0" y="233.7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#B5B5AF">Node</text>
+<rect x="262.8" y="216.0" width="67.2" height="27" rx="7" fill="#161616" stroke="#262626"/>
+<text x="274.8" y="233.7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#B5B5AF">Gemini</text>
+<rect x="338.0" y="216.0" width="45.6" height="27" rx="7" fill="#161616" stroke="#262626"/>
+<text x="350.0" y="233.7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#B5B5AF">Zod</text>
+<line x1="30" y1="260" x2="590" y2="260" stroke="#1C1C1C"/>
+<text x="30" y="282" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" fill="#7A7A72"><tspan fill="#6FDC8C">●</tspan>  vision → JSON schema → dynamic UI</text>
+</svg>

@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="390" viewBox="0 0 1280 390" role="img" aria-label="Tech stack">
+<title>Tech stack</title>
+<rect x="0.5" y="0.5" width="1279" height="389" rx="18" fill="#0A0A0A" stroke="#262626"/>
+<text x="40" y="40" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12" letter-spacing="1.6" fill="#7A7A72">§ STACK  ·  WHAT I SHIP WITH</text>
+<text x="40" y="84" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" letter-spacing="1.2" fill="#7A7A72">BACKEND</text>
+<rect x="200.0" y="64.0" width="69.2" height="28" rx="7" fill="#161616" stroke="#262626"/>
+<circle cx="215.0" cy="78.0" r="3.5" fill="#E07856"/>
+<text x="226.0" y="82.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#B5B5AF">Java</text>
+<rect x="279.2" y="64.0" width="123.8" height="28" rx="7" fill="#161616" stroke="#262626"/>
+<circle cx="294.2" cy="78.0" r="3.5" fill="#E07856"/>
+<text x="305.2" y="82.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#B5B5AF">Spring Boot</text>
+<rect x="413.0" y="64.0" width="155.0" height="28" rx="7" fill="#161616" stroke="#262626"/>
+<circle cx="428.0" cy="78.0" r="3.5" fill="#E07856"/>
+<text x="439.0" y="82.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#B5B5AF">Spring Security</text>
+<rect x="578.0" y="64.0" width="155.0" height="28" rx="7" fill="#161616" stroke="#262626"/>
+<circle cx="593.0" cy="78.0" r="3.5" fill="#E07856"/>
+<text x="604.0" y="82.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#B5B5AF">Hibernate / JPA</text>
+<rect x="743.0" y="64.0" width="139.4" height="28" rx="7" fill="#161616" stroke="#262626"/>
+<circle cx="758.0" cy="78.0" r="3.5" fill="#E07856"/>
+<text x="769.0" y="82.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#B5B5AF">Microservices</text>
+<rect x="892.4" y="64.0" width="147.2" height="28" rx="7" fill="#161616" stroke="#262626"/>
+<circle cx="907.4" cy="78.0" r="3.5" fill="#E07856"/>
+<text x="918.4" y="82.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#B5B5AF">REST · OpenAPI</text>
+<rect x="1049.6" y="64.0" width="77.0" height="28" rx="7" fill="#161616" stroke="#262626"/>
+<circle cx="1064.6" cy="78.0" r="3.5" fill="#E07856"/>
+<text x="1075.6" y="82.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#B5B5AF">Kafka</text>
+<rect x="1136.6" y="64.0" width="92.6" height="28" rx="7" fill="#161616" stroke="#262626"/>
+<circle cx="1151.6" cy="78.0" r="3.5" fill="#E07856"/>
+<text x="1162.6" y="82.5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#B5B5AF">FastAPI</text>
+<line x1="40" y1="106" x2="1240" y2="106" stroke="#1C1C1C"/>
+<text x="40" y="134" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" letter-spacing="1.2" fill="#7A7A72">AI</text>
+<rect x="200.0" y="114.0" width="116.0" height="28" rx="7" fill="#161616" stroke="#262626"/>
+<circle cx="215.0" cy="128.0" r="3.5" fill="#C7F574"/>
+<text x="226.0" y="132.6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#B5B5AF">OpenAI API</text>
+<rect x="326.0" y="114.0" width="84.8" height="28" rx="7" fill="#161616" stroke="#262626"/>
+<circle cx="341.0" cy="128.0" r="3.5" fill="#C7F574"/>
+<text x="352.0" y="132.6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#B5B5AF">Gemini</text>
+<rect x="420.8" y="114.0" width="139.4" height="28" rx="7" fill="#161616" stroke="#262626"/>
+<circle cx="435.8" cy="128.0" r="3.5" fill="#C7F574"/>
+<text x="446.8" y="132.6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#B5B5AF">RAG pipelines</text>
+<rect x="570.2" y="114.0" width="100.4" height="28" rx="7" fill="#161616" stroke="#262626"/>
+<circle cx="585.2" cy="128.0" r="3.5" fill="#C7F574"/>
+<text x="596.2" y="132.6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#B5B5AF">pgvector</text>
+<rect x="680.6" y="114.0" width="131.6" height="28" rx="7" fill="#161616" stroke="#262626"/>
+<circle cx="695.6" cy="128.0" r="3.5" fill="#C7F574"/>
+<text x="706.6" y="132.6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#B5B5AF">Voice agents</text>
+<rect x="822.2" y="114.0" width="123.8" height="28" rx="7" fill="#161616" stroke="#262626"/>
+<circle cx="837.2" cy="128.0" r="3.5" fill="#C7F574"/>
+<text x="848.2" y="132.6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#B5B5AF">InsightFace</text>
+<rect x="956.0" y="114.0" width="178.4" height="28" rx="7" fill="#161616" stroke="#262626"/>
+<circle cx="971.0" cy="128.0" r="3.5" fill="#C7F574"/>
+<text x="982.0" y="132.6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#B5B5AF">Prompt engineering</text>
+<line x1="40" y1="156" x2="1240" y2="156" stroke="#1C1C1C"/>
+<text x="40" y="184" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" letter-spacing="1.2" fill="#7A7A72">DATA</text>
+<rect x="200.0" y="164.0" width="116.0" height="28" rx="7" fill="#161616" stroke="#262626"/>
+<circle cx="215.0" cy="178.0" r="3.5" fill="#7AB8FF"/>
+<text x="226.0" y="182.6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#B5B5AF">PostgreSQL</text>
+<rect x="326.0" y="164.0" width="77.0" height="28" rx="7" fill="#161616" stroke="#262626"/>
+<circle cx="341.0" cy="178.0" r="3.5" fill="#7AB8FF"/>
+<text x="352.0" y="182.6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#B5B5AF">MySQL</text>
+<rect x="413.0" y="164.0" width="116.0" height="28" rx="7" fill="#161616" stroke="#262626"/>
+<circle cx="428.0" cy="178.0" r="3.5" fill="#7AB8FF"/>
+<text x="439.0" y="182.6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#B5B5AF">SQL Server</text>
+<rect x="539.0" y="164.0" width="92.6" height="28" rx="7" fill="#161616" stroke="#262626"/>
+<circle cx="554.0" cy="178.0" r="3.5" fill="#7AB8FF"/>
+<text x="565.0" y="182.6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#B5B5AF">MongoDB</text>
+<rect x="641.6" y="164.0" width="77.0" height="28" rx="7" fill="#161616" stroke="#262626"/>
+<circle cx="656.6" cy="178.0" r="3.5" fill="#7AB8FF"/>
+<text x="667.6" y="182.6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#B5B5AF">Redis</text>
+<rect x="728.6" y="164.0" width="139.4" height="28" rx="7" fill="#161616" stroke="#262626"/>
+<circle cx="743.6" cy="178.0" r="3.5" fill="#7AB8FF"/>
+<text x="754.6" y="182.6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#B5B5AF">Elasticsearch</text>
+<rect x="878.0" y="164.0" width="100.4" height="28" rx="7" fill="#161616" stroke="#262626"/>
+<circle cx="893.0" cy="178.0" r="3.5" fill="#7AB8FF"/>
+<text x="904.0" y="182.6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#B5B5AF">Supabase</text>
+<line x1="40" y1="206" x2="1240" y2="206" stroke="#1C1C1C"/>
+<text x="40" y="234" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" letter-spacing="1.2" fill="#7A7A72">CLOUD · OPS</text>
+<rect x="200.0" y="214.0" width="61.4" height="28" rx="7" fill="#161616" stroke="#262626"/>
+<circle cx="215.0" cy="228.0" r="3.5" fill="#E8C46B"/>
+<text x="226.0" y="232.6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#B5B5AF">AWS</text>
+<rect x="271.4" y="214.0" width="77.0" height="28" rx="7" fill="#161616" stroke="#262626"/>
+<circle cx="286.4" cy="228.0" r="3.5" fill="#E8C46B"/>
+<text x="297.4" y="232.6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#B5B5AF">Azure</text>
+<rect x="358.4" y="214.0" width="84.8" height="28" rx="7" fill="#161616" stroke="#262626"/>
+<circle cx="373.4" cy="228.0" r="3.5" fill="#E8C46B"/>
+<text x="384.4" y="232.6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#B5B5AF">Docker</text>
+<rect x="453.2" y="214.0" width="147.2" height="28" rx="7" fill="#161616" stroke="#262626"/>
+<circle cx="468.2" cy="228.0" r="3.5" fill="#E8C46B"/>
+<text x="479.2" y="232.6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#B5B5AF">GitHub Actions</text>
+<rect x="610.4" y="214.0" width="77.0" height="28" rx="7" fill="#161616" stroke="#262626"/>
+<circle cx="625.4" cy="228.0" r="3.5" fill="#E8C46B"/>
+<text x="636.4" y="232.6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#B5B5AF">Linux</text>
+<rect x="697.4" y="214.0" width="77.0" height="28" rx="7" fill="#161616" stroke="#262626"/>
+<circle cx="712.4" cy="228.0" r="3.5" fill="#E8C46B"/>
+<text x="723.4" y="232.6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#B5B5AF">Nginx</text>
+<rect x="784.4" y="214.0" width="77.0" height="28" rx="7" fill="#161616" stroke="#262626"/>
+<circle cx="799.4" cy="228.0" r="3.5" fill="#E8C46B"/>
+<text x="810.4" y="232.6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#B5B5AF">Maven</text>
+<line x1="40" y1="256" x2="1240" y2="256" stroke="#1C1C1C"/>
+<text x="40" y="284" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" letter-spacing="1.2" fill="#7A7A72">WEB · MOBILE</text>
+<rect x="200.0" y="264.0" width="116.0" height="28" rx="7" fill="#161616" stroke="#262626"/>
+<circle cx="215.0" cy="278.0" r="3.5" fill="#C792EA"/>
+<text x="226.0" y="282.6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#B5B5AF">TypeScript</text>
+<rect x="326.0" y="264.0" width="77.0" height="28" rx="7" fill="#161616" stroke="#262626"/>
+<circle cx="341.0" cy="278.0" r="3.5" fill="#C792EA"/>
+<text x="352.0" y="282.6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#B5B5AF">React</text>
+<rect x="413.0" y="264.0" width="92.6" height="28" rx="7" fill="#161616" stroke="#262626"/>
+<circle cx="428.0" cy="278.0" r="3.5" fill="#C792EA"/>
+<text x="439.0" y="282.6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#B5B5AF">Node.js</text>
+<rect x="515.6" y="264.0" width="92.6" height="28" rx="7" fill="#161616" stroke="#262626"/>
+<circle cx="530.6" cy="278.0" r="3.5" fill="#C792EA"/>
+<text x="541.6" y="282.6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#B5B5AF">Angular</text>
+<rect x="618.2" y="264.0" width="84.8" height="28" rx="7" fill="#161616" stroke="#262626"/>
+<circle cx="633.2" cy="278.0" r="3.5" fill="#C792EA"/>
+<text x="644.2" y="282.6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#B5B5AF">Kotlin</text>
+<rect x="713.0" y="264.0" width="155.0" height="28" rx="7" fill="#161616" stroke="#262626"/>
+<circle cx="728.0" cy="278.0" r="3.5" fill="#C792EA"/>
+<text x="739.0" y="282.6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#B5B5AF">Jetpack Compose</text>
+<line x1="40" y1="306" x2="1240" y2="306" stroke="#1C1C1C"/>
+<text x="40" y="334" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" letter-spacing="1.2" fill="#7A7A72">QUALITY</text>
+<rect x="200.0" y="314.0" width="77.0" height="28" rx="7" fill="#161616" stroke="#262626"/>
+<circle cx="215.0" cy="328.0" r="3.5" fill="#6FDC8C"/>
+<text x="226.0" y="332.6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#B5B5AF">JUnit</text>
+<rect x="287.0" y="314.0" width="92.6" height="28" rx="7" fill="#161616" stroke="#262626"/>
+<circle cx="302.0" cy="328.0" r="3.5" fill="#6FDC8C"/>
+<text x="313.0" y="332.6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#B5B5AF">Mockito</text>
+<rect x="389.6" y="314.0" width="84.8" height="28" rx="7" fill="#161616" stroke="#262626"/>
+<circle cx="404.6" cy="328.0" r="3.5" fill="#6FDC8C"/>
+<text x="415.6" y="332.6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#B5B5AF">pytest</text>
+<rect x="484.4" y="314.0" width="84.8" height="28" rx="7" fill="#161616" stroke="#262626"/>
+<circle cx="499.4" cy="328.0" r="3.5" fill="#6FDC8C"/>
+<text x="510.4" y="332.6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#B5B5AF">JMeter</text>
+<rect x="579.2" y="314.0" width="92.6" height="28" rx="7" fill="#161616" stroke="#262626"/>
+<circle cx="594.2" cy="328.0" r="3.5" fill="#6FDC8C"/>
+<text x="605.2" y="332.6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#B5B5AF">Postman</text>
+<rect x="681.8" y="314.0" width="139.4" height="28" rx="7" fill="#161616" stroke="#262626"/>
+<circle cx="696.8" cy="328.0" r="3.5" fill="#6FDC8C"/>
+<text x="707.8" y="332.6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#B5B5AF">Observability</text>
+</svg>
